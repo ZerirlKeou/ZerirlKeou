@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ZerirlKeou/ZerirlKeou/main/assets/banner.svg" alt="AO LIU — Quant, Machine Learning, Python" width="100%" />
+  <img src="https://raw.githubusercontent.com/ZerirlKeou/ZerirlKeou/main/assets/banner.svg?v=gold" alt="AO LIU — Quant, Machine Learning, Python" width="100%" />
 </div>
 
 <div align="center">
