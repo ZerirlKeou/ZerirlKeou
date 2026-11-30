@@ -1,51 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="AO LIU - Quant, Machine Learning, Python">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070b14"/>
-      <stop offset="0.55" stop-color="#0d1526"/>
-      <stop offset="1" stop-color="#111c33"/>
+      <stop offset="0" stop-color="#07080b"/>
+      <stop offset="0.55" stop-color="#10141a"/>
+      <stop offset="1" stop-color="#171c23"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#3b82f6"/>
-      <stop offset="0.5" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#a78bfa"/>
+      <stop offset="0" stop-color="#f2d08a"/>
+      <stop offset="0.5" stop-color="#d8b26a"/>
+      <stop offset="1" stop-color="#b8874a"/>
     </linearGradient>
     <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0" stop-color="#d8b26a" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#d8b26a" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    <radialGradient id="glowGold" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d8b26a" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#d8b26a" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowPurple" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    <radialGradient id="glowAmber" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e0a458" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#e0a458" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#d8b26a" stroke-opacity="0.05" stroke-width="1"/>
     </pattern>
   </defs>
   <rect width="1200" height="300" fill="url(#bg)"/>
   <rect width="1200" height="300" fill="url(#grid)"/>
-  <circle cx="1040" cy="30" r="280" fill="url(#glowBlue)"/>
-  <circle cx="60" cy="300" r="240" fill="url(#glowPurple)"/>
+  <circle cx="1040" cy="30" r="280" fill="url(#glowGold)"/>
+  <circle cx="60" cy="300" r="240" fill="url(#glowAmber)"/>
   <g>
-    <text x="80" y="112" fill="#f8fafc" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="2">AO LIU</text>
-    <text x="82" y="158" fill="#93c5fd" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="1.5">Quant · Machine Learning · Python</text>
-    <text x="82" y="195" fill="#94a3b8" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="1">Shanghai University · Computer Science</text>
+    <text x="80" y="112" fill="#f4efe6" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="2">AO <tspan fill="#d8b26a">LIU</tspan></text>
+    <text x="82" y="158" fill="#e6c98e" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="1.5">Quant · Machine Learning · Python</text>
+    <text x="82" y="195" fill="#9a958b" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="1">Shanghai University · Computer Science</text>
     <rect x="82" y="216" width="84" height="4" rx="2" fill="url(#accent)"/>
   </g>
   <g transform="translate(720 30)">
     <path d="M0 190 L40 158 L80 168 L120 128 L160 138 L200 96 L240 106 L280 64 L320 76 L360 34 L400 46 L400 230 L0 230 Z" fill="url(#chartFill)"/>
     <path d="M0 190 L40 158 L80 168 L120 128 L160 138 L200 96 L240 106 L280 64 L320 76 L360 34 L400 46" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <g fill="#22d3ee">
+    <g fill="#e6c98e">
       <circle cx="0" cy="190" r="3"/>
       <circle cx="120" cy="128" r="3"/>
       <circle cx="240" cy="106" r="3"/>
       <circle cx="360" cy="34" r="3"/>
     </g>
   </g>
-  <text x="1120" y="272" text-anchor="end" fill="#64748b" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="0.5">github.com/ZerirlKeou</text>
-  <rect x="0" y="296" width="1200" height="4" fill="url(#accent)" opacity="0.75"/>
+  <text x="1120" y="272" text-anchor="end" fill="#6f6a62" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="0.5">github.com/ZerirlKeou</text>
+  <rect x="0" y="296" width="1200" height="4" fill="url(#accent)" opacity="0.8"/>
 </svg>
