@@ -23,7 +23,7 @@ I like problems where the answer has to survive contact with real data: backtest
 
 ### Now
 
-- **Building** — the next iteration of [quantities-for-binance-futures](https://github.com/ZerirlKeou/quantities-for-binance-futures), with cleaner backtests, factor research, and ML pipelines.
+- **Focus** — quantitative research, machine learning, and reproducible tooling. My public framework is [quantities-for-binance-futures](https://github.com/ZerirlKeou/quantities-for-binance-futures).
 - **Researching** — physics-informed representation learning and time-series forecasting.
 - **Open to** — quant research, ML engineering, and open-source collaborations.
 
