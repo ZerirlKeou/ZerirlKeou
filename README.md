@@ -4,14 +4,14 @@
 
 <div align="center">
 
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" />
-<img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" />
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" />
-<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" />
-<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&amp;logo=opencv&amp;logoColor=white" />
-<img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&amp;logo=latex&amp;logoColor=white" />
-<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" />
+<img alt="Python" src="https://img.shields.io/badge/Python-D8B26A?style=flat-square&amp;logo=python&amp;logoColor=0A0C10" />
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-D8B26A?style=flat-square&amp;logo=pytorch&amp;logoColor=0A0C10" />
+<img alt="pandas" src="https://img.shields.io/badge/pandas-D8B26A?style=flat-square&amp;logo=pandas&amp;logoColor=0A0C10" />
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-D8B26A?style=flat-square&amp;logo=numpy&amp;logoColor=0A0C10" />
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-D8B26A?style=flat-square&amp;logo=scikitlearn&amp;logoColor=0A0C10" />
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-D8B26A?style=flat-square&amp;logo=opencv&amp;logoColor=0A0C10" />
+<img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-B8874A?style=flat-square&amp;logo=latex&amp;logoColor=0A0C10" />
+<img alt="Git" src="https://img.shields.io/badge/Git-B8874A?style=flat-square&amp;logo=git&amp;logoColor=0A0C10" />
 
 </div>
 
@@ -44,12 +44,12 @@ More on [my repositories](https://github.com/ZerirlKeou?tab=repositories).
 ### GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZerirlKeou&amp;show_icons=true&amp;hide=issues&amp;hide_border=false&amp;border_color=30363D&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZerirlKeou&amp;layout=compact&amp;langs_count=6&amp;hide_border=false&amp;border_color=30363D&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZerirlKeou&amp;show_icons=true&amp;hide=issues&amp;hide_border=false&amp;border_color=2A2E35&amp;bg_color=0A0C10&amp;title_color=E6C98E&amp;text_color=D8D3C8&amp;icon_color=D8B26A&amp;rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZerirlKeou&amp;layout=compact&amp;langs_count=6&amp;hide_border=false&amp;border_color=2A2E35&amp;bg_color=0A0C10&amp;title_color=E6C98E&amp;text_color=D8D3C8" alt="Top languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ZerirlKeou&amp;theme=dark&amp;hide_border=false&amp;border=30363D&amp;background=0D1117&amp;stroke=30363D&amp;ring=58A6FF&amp;fire=F778BA&amp;currStreakLabel=58A6FF" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ZerirlKeou&amp;theme=dark&amp;hide_border=false&amp;border=2A2E35&amp;background=0A0C10&amp;stroke=2A2E35&amp;ring=E6C98E&amp;fire=E0A458&amp;currStreakLabel=E6C98E" alt="GitHub streak" />
 </div>
 
 ### Let's build
@@ -57,8 +57,8 @@ More on [my repositories](https://github.com/ZerirlKeou?tab=repositories).
 If something here is useful, star it, fork it, or open an issue — I read everything. For research or collaboration, the fastest way is a GitHub issue on the relevant repository.
 
 <div align="center">
-  <img src="https://img.shields.io/github/followers/ZerirlKeou?label=Followers&amp;style=flat-square&amp;color=58A6FF" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/last-commit/ZerirlKeou/ZerirlKeou?label=Last%20update&amp;style=flat-square&amp;color=58A6FF" alt="Last update" />
+  <img src="https://img.shields.io/github/followers/ZerirlKeou?label=Followers&amp;style=flat-square&amp;color=D8B26A" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/last-commit/ZerirlKeou/ZerirlKeou?label=Last%20update&amp;style=flat-square&amp;color=D8B26A" alt="Last update" />
 </div>
 
 <div align="center">
