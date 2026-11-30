@@ -52,10 +52,6 @@ More on [my repositories](https://github.com/ZerirlKeou?tab=repositories).
   <img src="https://streak-stats.demolab.com?user=ZerirlKeou&amp;theme=dark&amp;hide_border=false&amp;border=30363D&amp;background=0D1117&amp;stroke=30363D&amp;ring=58A6FF&amp;fire=F778BA&amp;currStreakLabel=58A6FF" alt="GitHub streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZerirlKeou&amp;bg_color=0D1117&amp;color=58A6FF&amp;line=58A6FF&amp;point=F778BA&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="Contribution activity" width="100%" />
-</div>
-
 ### Let's build
 
 If something here is useful, star it, fork it, or open an issue — I read everything. For research or collaboration, the fastest way is a GitHub issue on the relevant repository.
