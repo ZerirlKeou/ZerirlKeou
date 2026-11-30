@@ -4,14 +4,14 @@
 
 <div align="center">
 
-<img alt="Python" src="https://img.shields.io/badge/Python-D8B26A?style=flat-square&amp;logo=python&amp;logoColor=0A0C10" />
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-D8B26A?style=flat-square&amp;logo=pytorch&amp;logoColor=0A0C10" />
-<img alt="pandas" src="https://img.shields.io/badge/pandas-D8B26A?style=flat-square&amp;logo=pandas&amp;logoColor=0A0C10" />
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-D8B26A?style=flat-square&amp;logo=numpy&amp;logoColor=0A0C10" />
-<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-D8B26A?style=flat-square&amp;logo=scikitlearn&amp;logoColor=0A0C10" />
-<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-D8B26A?style=flat-square&amp;logo=opencv&amp;logoColor=0A0C10" />
-<img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-B8874A?style=flat-square&amp;logo=latex&amp;logoColor=0A0C10" />
-<img alt="Git" src="https://img.shields.io/badge/Git-B8874A?style=flat-square&amp;logo=git&amp;logoColor=0A0C10" />
+<img alt="Python" src="https://img.shields.io/badge/Python-3E6B8A?style=flat-square&amp;logo=python&amp;logoColor=white" />
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-B85C4A?style=flat-square&amp;logo=pytorch&amp;logoColor=white" />
+<img alt="pandas" src="https://img.shields.io/badge/pandas-5E4B7A?style=flat-square&amp;logo=pandas&amp;logoColor=white" />
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-2F6F6A?style=flat-square&amp;logo=numpy&amp;logoColor=white" />
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-B8863B?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" />
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-4F5D8A?style=flat-square&amp;logo=opencv&amp;logoColor=white" />
+<img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-5E7A5A?style=flat-square&amp;logo=latex&amp;logoColor=white" />
+<img alt="Git" src="https://img.shields.io/badge/Git-8A4B3A?style=flat-square&amp;logo=git&amp;logoColor=white" />
 
 </div>
 
@@ -52,9 +52,12 @@ More on [my repositories](https://github.com/ZerirlKeou?tab=repositories).
   <img src="https://streak-stats.demolab.com?user=ZerirlKeou&amp;theme=dark&amp;hide_border=false&amp;border=2A2E35&amp;background=0A0C10&amp;stroke=2A2E35&amp;ring=E6C98E&amp;fire=E0A458&amp;currStreakLabel=E6C98E" alt="GitHub streak" />
 </div>
 
-### Let's build
+### Contact
 
-If something here is useful, star it, fork it, or open an issue — I read everything. For research or collaboration, the fastest way is a GitHub issue on the relevant repository.
+- **Email** — [zerirl_keou@outlook.com](mailto:zerirl_keou@outlook.com)
+- **GitHub** — [@ZerirlKeou](https://github.com/ZerirlKeou)
+
+For research, quant, or open-source collaboration, email is the fastest way. For bugs or feature requests, open an issue on the relevant repository. I read everything.
 
 <div align="center">
   <img src="https://img.shields.io/github/followers/ZerirlKeou?label=Followers&amp;style=flat-square&amp;color=D8B26A" alt="GitHub followers" />
