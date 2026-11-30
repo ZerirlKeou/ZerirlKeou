@@ -44,7 +44,7 @@ More on [my repositories](https://github.com/ZerirlKeou?tab=repositories).
 ### GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZerirlKeou&amp;show_icons=true&amp;hide=issues&amp;include_all_commits=true&amp;hide_border=false&amp;border_color=30363D&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZerirlKeou&amp;show_icons=true&amp;hide=issues&amp;hide_border=false&amp;border_color=30363D&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=58A6FF&amp;rank_icon=github" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZerirlKeou&amp;layout=compact&amp;langs_count=6&amp;hide_border=false&amp;border_color=30363D&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9" alt="Top languages" />
 </div>
 
