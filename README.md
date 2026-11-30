@@ -54,7 +54,7 @@ More on [my repositories](https://github.com/ZerirlKeou?tab=repositories).
 
 ### Contact
 
-- **Email** — [zerirl_keou@outlook.com](mailto:zerirl_keou@outlook.com)
+- **Email** — zerirl_keou [at] outlook [dot] com
 - **GitHub** — [@ZerirlKeou](https://github.com/ZerirlKeou)
 
 For research, quant, or open-source collaboration, email is the fastest way. For bugs or feature requests, open an issue on the relevant repository. I read everything.
